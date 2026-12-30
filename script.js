@@ -1,3 +1,10 @@
+// GoatCounter - kidaya masu ziyara
+var gc = document.createElement('script');
+gc.async = true;
+gc.src = '//gc.zgo.at/count.js';
+gc.dataset.goatcounter = 'https://darulquranussalafiyya.goatcounter.com/count';
+document.head.appendChild(gc);
+
 let c = 0;
 function tasbih(){
   c++;
@@ -60,4 +67,3 @@ document.getElementById('greg-date').innerText = "📅 "+today.toLocaleDateStrin
 document.getElementById('hijri-date').innerText = "☪️ "+new Intl.DateTimeFormat('en-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(today).replace(' AH','')+" AH";
 }
 
-  
